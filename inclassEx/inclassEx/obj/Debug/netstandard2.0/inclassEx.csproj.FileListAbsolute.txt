@@ -1,0 +1,14 @@
+D:\44000\inclassEx\inclassEx\bin\Debug\netstandard2.0\inclassEx.deps.json
+D:\44000\inclassEx\inclassEx\bin\Debug\netstandard2.0\inclassEx.dll
+D:\44000\inclassEx\inclassEx\bin\Debug\netstandard2.0\ref\inclassEx.dll
+D:\44000\inclassEx\inclassEx\bin\Debug\netstandard2.0\inclassEx.pdb
+D:\44000\inclassEx\inclassEx\obj\Debug\netstandard2.0\inclassEx.csproj.AssemblyReference.cache
+D:\44000\inclassEx\inclassEx\obj\Debug\netstandard2.0\App.xaml.g.cs
+D:\44000\inclassEx\inclassEx\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+D:\44000\inclassEx\inclassEx\obj\Debug\netstandard2.0\inclassEx.AssemblyInfoInputs.cache
+D:\44000\inclassEx\inclassEx\obj\Debug\netstandard2.0\inclassEx.AssemblyInfo.cs
+D:\44000\inclassEx\inclassEx\obj\Debug\netstandard2.0\inclassEx.csproj.CoreCompileInputs.cache
+D:\44000\inclassEx\inclassEx\obj\Debug\netstandard2.0\XamlC.stamp
+D:\44000\inclassEx\inclassEx\obj\Debug\netstandard2.0\inclassEx.dll
+D:\44000\inclassEx\inclassEx\obj\Debug\netstandard2.0\ref\inclassEx.dll
+D:\44000\inclassEx\inclassEx\obj\Debug\netstandard2.0\inclassEx.pdb

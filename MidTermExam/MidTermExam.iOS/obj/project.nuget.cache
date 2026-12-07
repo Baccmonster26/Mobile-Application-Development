@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "gLqH3+4gaEthXxzmowmqr8n1FYx8XEAN3HBIQhEkCqNMbLzQ6vD/I4npnB1N5RlU3FRb+vMI8E0FFLxcO5YBpA==",
+  "success": true,
+  "projectFilePath": "D:\\44000\\MidTermExam\\MidTermExam.iOS\\MidTermExam.iOS.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\avery12\\.nuget\\packages\\system.numerics.vectors\\4.5.0\\system.numerics.vectors.4.5.0.nupkg.sha512",
+    "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\xamarin.essentials\\1.6.1\\xamarin.essentials.1.6.1.nupkg.sha512",
+    "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\xamarin.forms\\5.0.0.2012\\xamarin.forms.5.0.0.2012.nupkg.sha512"
+  ],
+  "logs": []
+}

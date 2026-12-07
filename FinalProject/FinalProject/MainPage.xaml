@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FinalProject.MainPage">
+
+    <StackLayout>
+        <Frame BackgroundColor="LightGray" Padding="24" CornerRadius="0">
+            <Label Text="Login" HorizontalTextAlignment="Center" TextColor="White" FontSize="36"/>
+        </Frame>
+        <Entry x:Name="Username" Placeholder="Username"/>
+        <Entry x:Name="Password" Placeholder="Password" IsPassword="True"/>
+        <Button Text="Login" 
+                TextColor="White"
+                BackgroundColor="Blue"
+                Clicked="OnLoginClicked"/>
+        <Button Text="Login as guest" 
+                TextColor="White"
+                BackgroundColor="Blue"
+                Clicked="OnGuestClicked"/>
+        <Button Text="Create Account" 
+                TextColor="White"
+                BackgroundColor="Blue"
+                Clicked="OnCreateClicked"/>
+    </StackLayout>
+
+</ContentPage>
